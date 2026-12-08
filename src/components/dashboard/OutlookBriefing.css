@@ -1,0 +1,95 @@
+.atmos-outlook {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.atmos-outlook__title {
+  font-size: var(--text-xl);
+}
+
+.atmos-outlook__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.atmos-outlook__item {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-elevated);
+  overflow: hidden;
+}
+
+.atmos-outlook__trigger {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.atmos-outlook__trigger:hover {
+  background-color: var(--surface-interactive);
+}
+
+.atmos-outlook__day {
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.atmos-outlook__summary {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.atmos-outlook__precip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.atmos-outlook__temps {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.atmos-outlook__temps span {
+  color: var(--text-muted);
+}
+
+.atmos-outlook__chevron {
+  color: var(--text-muted);
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.atmos-outlook__chevron.is-open {
+  transform: rotate(180deg);
+  color: var(--accent-primary);
+}
+
+.atmos-outlook__detail-wrap {
+  overflow: hidden;
+}
+
+.atmos-outlook__detail {
+  padding: 0 var(--space-4) var(--space-4);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}

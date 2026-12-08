@@ -1,0 +1,41 @@
+.atmos-wx-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface-elevated);
+  flex-shrink: 0;
+}
+
+.atmos-wx-icon.is-solar {
+  background-color: var(--accent-primary-soft);
+  border-color: rgba(229, 169, 60, 0.35);
+  color: var(--accent-primary);
+}
+
+.atmos-wx-icon.is-night {
+  background-color: var(--status-mist-soft);
+  border-color: rgba(243, 241, 236, 0.2);
+  color: var(--text-primary);
+}
+
+.atmos-wx-icon.is-rain {
+  background-color: var(--status-calm-soft);
+  border-color: rgba(116, 168, 137, 0.35);
+  color: var(--status-calm);
+}
+
+.atmos-wx-icon.is-storm {
+  background-color: var(--status-alert-soft);
+  border-color: rgba(224, 109, 83, 0.38);
+  color: var(--status-alert);
+}
+
+.atmos-wx-icon.is-mist {
+  background-color: var(--status-mist-soft);
+  border-color: rgba(154, 163, 173, 0.28);
+  color: var(--status-mist);
+}

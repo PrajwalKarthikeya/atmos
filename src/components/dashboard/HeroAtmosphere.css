@@ -1,0 +1,149 @@
+.atmos-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.atmos-hero-orb {
+  position: absolute;
+  top: -4rem;
+  right: -3rem;
+  width: 18rem;
+  height: 18rem;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(42px);
+  opacity: 0.36;
+  background: radial-gradient(circle, var(--accent-primary) 0%, transparent 70%);
+}
+
+.atmos-hero--overcast .atmos-hero-orb {
+  background: radial-gradient(circle, var(--status-mist) 0%, transparent 70%);
+}
+
+.atmos-hero--rain .atmos-hero-orb {
+  background: radial-gradient(circle, var(--status-calm) 0%, transparent 70%);
+}
+
+.atmos-hero--storm .atmos-hero-orb,
+.atmos-hero--twilight .atmos-hero-orb {
+  background: radial-gradient(circle, var(--status-alert) 0%, transparent 70%);
+}
+
+.atmos-hero__header,
+.atmos-hero__location,
+.atmos-hero__main {
+  position: relative;
+  z-index: var(--z-base);
+}
+
+.atmos-hero__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.atmos-hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.atmos-hero__city-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.atmos-hero__city-row h1 {
+  font-size: clamp(1.5rem, 2.8vw, 2.125rem);
+}
+
+.atmos-hero__pin {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.atmos-hero__meta {
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.atmos-hero__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.atmos-hero__temp-block {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-5);
+}
+
+.atmos-hero__temp {
+  font-size: clamp(3.5rem, 8vw, 5.25rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: var(--text-primary);
+}
+
+.atmos-hero__range {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-bottom: var(--space-1);
+}
+
+.atmos-hero__condition {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.atmos-hero__hilow {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.atmos-hero__glance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.atmos-hero__glance span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.atmos-hero__glance svg {
+  color: var(--accent-primary);
+}
+
+.atmos-hero__narrative {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  max-width: 58ch;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-subtle);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.atmos-hero__sparkle {
+  color: var(--accent-primary);
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}

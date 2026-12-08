@@ -1,0 +1,60 @@
+.atmos-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-primary);
+  user-select: none;
+}
+
+.atmos-logo__mark {
+  flex-shrink: 0;
+  display: block;
+}
+
+.atmos-logo--sm .atmos-logo__mark {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.atmos-logo--md .atmos-logo__mark {
+  width: 2.125rem;
+  height: 2.125rem;
+}
+
+.atmos-logo--lg .atmos-logo__mark {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.atmos-logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.atmos-logo__wordmark {
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.atmos-logo--sm .atmos-logo__wordmark {
+  font-size: var(--text-sm);
+}
+
+.atmos-logo--md .atmos-logo__wordmark {
+  font-size: var(--text-base);
+}
+
+.atmos-logo--lg .atmos-logo__wordmark {
+  font-size: var(--text-xl);
+}
+
+.atmos-logo__subtitle {
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}

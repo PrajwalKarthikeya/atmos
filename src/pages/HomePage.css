@@ -1,0 +1,210 @@
+.atmos-home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.atmos-hero-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.atmos-hero-card__title {
+  font-size: var(--text-display);
+  max-width: 18ch;
+}
+
+.atmos-hero-card__copy {
+  max-width: 56ch;
+  color: var(--text-secondary);
+}
+
+.atmos-hero-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.atmos-spec-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.atmos-spec-card__title {
+  font-size: var(--text-xl);
+}
+
+.atmos-spec-list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.atmos-spec-list__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: var(--text-sm);
+}
+
+.atmos-spec-list__row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.atmos-spec-list__row dt {
+  color: var(--text-muted);
+}
+
+.atmos-spec-list__row dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 500;
+}
+
+.atmos-block-title {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+
+.atmos-block-subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-5);
+}
+
+/* Color swatches */
+.atmos-swatch-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.atmos-swatch-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.atmos-swatch-item__chip {
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+}
+
+.atmos-swatch-item__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.atmos-swatch-item__name {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.atmos-swatch-item__var {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.atmos-swatch-item__role {
+  margin-left: auto;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+/* Typography showcase */
+.atmos-type-samples {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.atmos-type-sample {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.atmos-type-sample__label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.atmos-type-sample__display {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.atmos-type-sample__mono {
+  font-size: var(--text-lg);
+  color: var(--accent-primary);
+}
+
+.atmos-type-sample__body {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Component demos */
+.atmos-demo-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.atmos-demo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.atmos-demo-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.atmos-demo-header .atmos-block-title {
+  margin-bottom: 0;
+}
+
+.atmos-demo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.atmos-skeleton-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-elevated);
+}

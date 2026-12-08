@@ -1,0 +1,26 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Local Three.js reference archive (installed via npm instead)
+three.js-master/
+three.js-master.zip
+
+# Project journals, planning docs, and non-code workspace files
+JOURNAL_*.md
+docs/
+Details.md
+UNIT1MONGO.pptx
+
+# Environment variables (never commit API keys)
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

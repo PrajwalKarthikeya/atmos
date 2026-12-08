@@ -1,0 +1,207 @@
+/* ==========================================================================
+   ATMOS Design System Tokens
+   Palette Philosophy: Obsidian Basalt, Warm Alabaster, Solar Ochre, Sage & Ember
+   (Intentionally avoids generic neon-blue / purple SaaS palettes)
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Background & Atmospheric Surfaces */
+  --bg-canvas: #090a0d;
+  --bg-ambient: radial-gradient(
+    ellipse 85% 55% at 50% -10%,
+    rgba(229, 169, 60, 0.08),
+    transparent 68%
+  );
+  --surface-primary: #111318;
+  --surface-elevated: #171a21;
+  --surface-interactive: #1e222b;
+  --surface-glass: rgba(17, 19, 24, 0.84);
+
+  /* Typography Colors (WCAG AA+ contrast on dark surfaces) */
+  --text-primary: #f3f1ec;
+  --text-secondary: #b4b0a8;
+  --text-muted: #8a867e;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(243, 241, 236, 0.09);
+  --border-strong: rgba(243, 241, 236, 0.2);
+
+  /* Brand & Atmospheric Semantic Accents */
+  --accent-primary: #e5a93c;
+  --accent-primary-hover: #eeb852;
+  --accent-primary-soft: rgba(229, 169, 60, 0.14);
+  --accent-primary-contrast: #14110a;
+
+  --status-calm: #74a889;
+  --status-calm-soft: rgba(116, 168, 137, 0.15);
+
+  --status-caution: #e09f45;
+  --status-caution-soft: rgba(224, 159, 69, 0.15);
+
+  --status-alert: #e06d53;
+  --status-alert-soft: rgba(224, 109, 83, 0.16);
+
+  --status-mist: #9aa3ad;
+  --status-mist-soft: rgba(154, 163, 173, 0.14);
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+
+  /* Skeleton Shimmer */
+  --skeleton-base: #1a1d24;
+  --skeleton-highlight: #242832;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Daylight Limestone & Warm Paper Surfaces */
+  --bg-canvas: #f5f2eb;
+  --bg-ambient: radial-gradient(
+    ellipse 85% 55% at 50% -10%,
+    rgba(184, 115, 20, 0.07),
+    transparent 68%
+  );
+  --surface-primary: #ffffff;
+  --surface-elevated: #faf8f3;
+  --surface-interactive: #eeebe3;
+  --surface-glass: rgba(250, 248, 243, 0.86);
+
+  /* Typography Colors */
+  --text-primary: #141519;
+  --text-secondary: #4a4842;
+  --text-muted: #6c6960;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(20, 21, 25, 0.09);
+  --border-strong: rgba(20, 21, 25, 0.2);
+
+  /* Brand & Semantic Accents */
+  --accent-primary: #b87314;
+  --accent-primary-hover: #9c600e;
+  --accent-primary-soft: rgba(184, 115, 20, 0.12);
+  --accent-primary-contrast: #fffdf8;
+
+  --status-calm: #2c6e49;
+  --status-calm-soft: rgba(44, 110, 73, 0.11);
+
+  --status-caution: #a86411;
+  --status-caution-soft: rgba(168, 100, 17, 0.12);
+
+  --status-alert: #b8422b;
+  --status-alert-soft: rgba(184, 66, 43, 0.12);
+
+  --status-mist: #59616a;
+  --status-mist-soft: rgba(89, 97, 106, 0.11);
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 3px rgba(20, 21, 25, 0.06);
+  --shadow-md: 0 10px 28px rgba(20, 21, 25, 0.08);
+  --shadow-lg: 0 20px 48px rgba(20, 21, 25, 0.12);
+
+  /* Skeleton Shimmer */
+  --skeleton-base: #e9e5dc;
+  --skeleton-highlight: #f3f0e9;
+}
+
+:root {
+  /* Typography Families */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: 1.75rem;     /* 28px */
+  --text-3xl: 2.375rem;    /* 38px */
+  --text-display: clamp(2.25rem, 4.5vw, 3.5rem);
+
+  /* Spacing Scale (4px base) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+
+  /* Radii */
+  --radius-sm: 0.5rem;   /* 8px */
+  --radius-md: 0.75rem;  /* 12px */
+  --radius-lg: 1rem;     /* 16px */
+  --radius-xl: 1.375rem; /* 22px */
+  --radius-pill: 9999px;
+
+  /* Layout Constraints */
+  --container-max: 1360px;
+  --header-height: 4.25rem; /* 68px */
+  --sidebar-width: 15.25rem; /* 244px */
+  --sidebar-collapsed: 4.75rem; /* 76px */
+  --mobile-dock-height: 4.25rem;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-modal: 60;
+
+  /* Motion Timing */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+}
+
+/* ==========================================================================
+   Atmospheric Mood Ambience (Adaptive without generic blue SaaS gradients)
+   ========================================================================== */
+[data-mood='clear'] {
+  --bg-ambient: radial-gradient(
+    ellipse 85% 55% at 55% -10%,
+    rgba(229, 169, 60, 0.11),
+    transparent 68%
+  );
+}
+
+[data-mood='twilight'] {
+  --bg-ambient: radial-gradient(
+    ellipse 90% 55% at 50% -10%,
+    rgba(217, 119, 87, 0.12),
+    transparent 70%
+  );
+}
+
+[data-mood='overcast'] {
+  --bg-ambient: radial-gradient(
+    ellipse 85% 55% at 50% -10%,
+    rgba(154, 163, 173, 0.12),
+    transparent 68%
+  );
+}
+
+[data-mood='rain'] {
+  --bg-ambient: radial-gradient(
+    ellipse 90% 60% at 50% -10%,
+    rgba(104, 138, 134, 0.14),
+    transparent 70%
+  );
+}
+
+[data-mood='storm'] {
+  --bg-ambient: radial-gradient(
+    ellipse 90% 55% at 50% -10%,
+    rgba(224, 109, 83, 0.14),
+    transparent 68%
+  );
+}
